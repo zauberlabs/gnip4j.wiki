@@ -178,14 +178,7 @@ you first need to know the subdomain name of the stream, and it's data collector
 
 If you log-in into your gnip account, you should reach to the following screen:
 
-            <para>
-            <inlinemediaobject>
-                <imageobject>
-                    <imagedata fileref="./images/consoledashboard.png"
-                        align="center" valign="middle"/>
-                </imageobject>
-            </inlinemediaobject>
-            </para>
+![Alt text](images/consoledashboard.png "Oops! console dashboard")
 
 In this example, the username is `acme`, the hostname `acme-powertrack`,
 and the data collector id is `1`.
