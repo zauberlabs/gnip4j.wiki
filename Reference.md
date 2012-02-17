@@ -181,7 +181,7 @@ If you log-in into your gnip account, you should reach to the following screen:
             <para>
             <inlinemediaobject>
                 <imageobject>
-                    <imagedata fileref="./images/powertrackdashboard.jpg"
+                    <imagedata fileref="./images/consoledashboard.png"
                         align="center" valign="middle"/>
                 </imageobject>
             </inlinemediaobject>
