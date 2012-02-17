@@ -4,7 +4,7 @@ Gnip4j is distributed in using the
 
 ## Versions
 
-### Gnip4j 0.3
+### Gnip4j 1.0
 
  * Updates to support the new API
  * Missing property order "type" for Geo.java ( thanks simonwg )
