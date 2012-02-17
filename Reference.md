@@ -291,13 +291,7 @@ The stream's stats is exported using JMX by default (if platform supports it).
 These stats are located in the MBean named `com.zaubersoftware.gnip4j.streams.DDDDDDD-ID`
 where `DDDDDDD` is the stream domain, and `ID` is the collector's id.
 
-        <inlinemediaobject>
-                <imageobject>
-                    <imagedata fileref="./images/jmxconsole.png"
-                        align="center" valign="middle"/>
-                </imageobject>
-        </inlinemediaobject>
-
+![Alt text](images/consoledashboard.png "Oops! console dashboard")
 
 JMX monitoring can be turned off using `facade.setUseJMX(false)`.
 
