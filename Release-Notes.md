@@ -4,6 +4,13 @@ Gnip4j is distributed in using the
 
 ## Versions
 
+### Gnip4j 0.3
+
+ * Updates to support the new API
+ * Missing property order "type" for Geo.java ( thanks simonwg )
+ * cannot deserialize properly for the geo coordinates ( thanks simonwg )
+
+
 ### Gnip4j 0.2
 
  * Added UriStrategy to generate URI to connect to Gnip endpoint
