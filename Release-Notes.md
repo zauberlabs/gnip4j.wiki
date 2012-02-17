@@ -9,6 +9,7 @@ Gnip4j is distributed in using the
  * Updates to support the new API
  * Missing property order "type" for Geo.java ( thanks simonwg )
  * cannot deserialize properly for the geo coordinates ( thanks simonwg )
+ * remove support for Apache HttpClient 
 
 
 ### Gnip4j 0.2
