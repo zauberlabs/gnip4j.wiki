@@ -204,7 +204,7 @@ you will probably want to mock that implementation so it does not connect to net
 After creating the facade, you must retrieve a `GnipStream`.
 
 ```java
-    final String account = "YourAccount";
+final String account = "YourAccount";
 final String streamName = "prod";
 final AtomicInteger counter = new AtomicInteger();
 
