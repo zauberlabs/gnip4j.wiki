@@ -189,8 +189,7 @@ First you must have an instance of `GnipFacade`. Usually you will have
 an unique instance of the facade and multiples streams for different data collectors.
 
 ```java
-    final String domain = "acme-powertrack";
-    final String username = "acme";
+    final String username = "user@domain.com";
     final String password = "******";
 
     final GnipFacade gnip = new DefaultGnipFacade(
@@ -205,21 +204,23 @@ you will probably want to mock that implementation so it does not connect to net
 After creating the facade, you must retrieve a `GnipStream`.
 
 ```java
-    final long dataCollectorId = 1;
-    final AtomicInteger counter = new AtomicInteger();
-    final StreamNotification observer = new StreamNotificationAdapter() {
-        @Override
-        public void notify(final Activity activity, final GnipStream stream) {
-            final int i = counter.getAndIncrement();
-            System.out.println(i + "-" + activity.getBody()
-                                 + " " + activity.getGnip().getMatchingRules());
-            if (i >= 10) {
-                stream.close();
-            }
+    final String account = "YourAccount";
+final String streamName = "prod";
+final AtomicInteger counter = new AtomicInteger();
+
+final StreamNotification observer = new StreamNotificationAdapter() {
+    @Override
+    public void notify(final Activity activity, final GnipStream stream) {
+        final int i = counter.getAndIncrement();
+        System.out.println(i + "-" + activity.getBody() 
+                             + " " + activity.getGnip().getMatchingRules());
+        if (i >= 10) {
+            stream.close();
         }
-    };
-    final GnipStream stream = gnip.createStream(domain, dataCollectorId, observer);
-    stream.await();
+    }
+};
+final GnipStream stream = gnip.createStream(account, streamName, n);
+stream.await();
 ```
 
 When you don't want to process any more activity you **MUST** call
