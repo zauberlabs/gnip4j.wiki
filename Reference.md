@@ -194,7 +194,7 @@ an unique instance of the facade and multiples streams for different data collec
 
     final GnipFacade gnip = new DefaultGnipFacade(
         new JRERemoteResourceProvider(
-                new InmutableGnipAuthentication(username, password)));
+                new ImmutableGnipAuthentication(username, password)));
 ```
 
 `JRERemoteResourceProvider` is an implementation of `RemoteResourceProvider`
