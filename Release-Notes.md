@@ -4,6 +4,12 @@ Gnip4j is distributed in using the
 
 ## Versions
 
+### Gnip4j 1.1.1 (2013-08-08)
+
+ * Bugfix: Rule encoding fix: when ASCII chars where encoded with default charset instead of using utf-8
+ * enhace: DefaultUriStrategy can be parameterized with the publisher (twitter, tumblr, ...)
+ * enhace: JRERemoteResourceProvider:  more verborragic error reporting
+
 ### Gnip4j 1.0
 
  * Updates to support the new API coming up on March 2012 ( not compatible with previous API )
