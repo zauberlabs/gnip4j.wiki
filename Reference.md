@@ -171,7 +171,7 @@ Gnip4j provides an anemic interface to access Gnip services. This interface is c
 
 ### Consuming activities from the PowerTrack Stream
 
-To consume an [activity stream](http://docs.gnip.com/w/page/23724581/Gnip-Full-Documentation#StreamingHTTP)
+To consume an [activity stream](http://support.gnip.com/apis/consuming_streaming_data.html)
 you first need to know the subdomain name of the stream, and it's data collector id.
 
 #### Getting Stream domain and data collector id
