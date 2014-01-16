@@ -26,7 +26,7 @@ effectively.
 ### Overview
 
 Gnip4j is an Open Source (ASFL 2.0) library to access and process Activities (tweets)
-from the [Gnip API](http://docs.gnip.com/w/page/23724581/Gnip-Full-Documentation).
+from the [Gnip API](http://support.gnip.com/apis/).
 
 **Warning**: Because library is in an early stage, it does not support all the API operations.
 
