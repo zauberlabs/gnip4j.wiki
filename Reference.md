@@ -49,7 +49,7 @@ Following the best practices of [Maven](http://maven.apache.org/)
 it is recommended to declare all the available artifacts in the  [dependencyManagement](http://maven.apache.org/guides/introduction/introduction-to-dependency-mechanism.html):
 
 ```xml
-    <dependencyManagment>
+    <dependencyManagement>
        <dependency>
           <groupId>com.zaubersoftware.gnip4j</groupId>
           <artifactId>gnip4j-core</artifactId>
@@ -65,7 +65,7 @@ it is recommended to declare all the available artifacts in the  [dependencyMana
           <artifactId>gnip4j-mule-transport</artifactId>
           <version>${gnip4j.version}</version>
        </dependency>
-    </dependencyManagment>
+    </dependencyManagement>
     ...
     <properties>
         <gnip4j.version>0.0</gnip4j.version>
