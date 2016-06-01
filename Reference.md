@@ -68,7 +68,7 @@ it is recommended to declare all the available artifacts in the  [dependencyMana
     </dependencyManagement>
     ...
     <properties>
-        <gnip4j.version>0.0</gnip4j.version>
+        <gnip4j.version>1.1.1</gnip4j.version>
     </properties>
 ```
 
