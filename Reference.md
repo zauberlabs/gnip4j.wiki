@@ -8,7 +8,7 @@
 
 ## Legal Notice
 
-Copyright 2011 Zauber S.A. All Rights Reserved.
+Copyright 2011-2016 Zauber S.A. All Rights Reserved.
 
 Copies of this document may be made for your own use and for
 distribution to others, provided that you do not charge any fee for such
@@ -39,9 +39,8 @@ The library provides the following artifacts:
   * `gnip4-http`: Provides an implementation that uses
     [Apache HttpClient](http://hc.apache.org/httpcomponents-client-ga/)
     instead of standard
-    [JDK UrlConnection](http://download.oracle.com/javase/6/docs/api/java/net/URLConnection.html)
+    [JDK UrlConnection](http://download.oracle.com/javase/8/docs/api/java/net/URLConnection.html)
     to connect to the Gnip host.
-  * `gnip4j-mule-transport`: Provides a [Mule ESB](http://www.mulesoft.org/) transport
 
 #### Maven Support
 
@@ -68,7 +67,7 @@ it is recommended to declare all the available artifacts in the  [dependencyMana
     </dependencyManagement>
     ...
     <properties>
-        <gnip4j.version>1.1.1</gnip4j.version>
+        <gnip4j.version>2.0.0</gnip4j.version>
     </properties>
 ```
 
@@ -147,13 +146,8 @@ trace all gnip4j logging:
 ### Base64
 
 When using the `JRERemoteResourceProvider` implementation
-(that's the one that uses [JDK UrlConnection](http://download.oracle.com/javase/6/docs/api/java/net/URLConnection.html) to connect to the Gnip host)
+(that's the one that uses [JDK UrlConnection](http://download.oracle.com/javase/8/docs/api/java/net/URLConnection.html) to connect to the Gnip host)
 user and password authentication information need to be sent coded in base64.
-
-For now the default SPI implementation uses `sun.misc.BASE64Encoder`,
-but as this will not be available in all JRE implementations (for example: Android),
-there is room for others SPI implementations. Package:
-`com.zaubersoftware.gnip4j.api.support.base64`.
 
 **NOTE**: This is not required if using `gnip4-http` implementation
 (class `HttpClientRemoteResourceProvider`).
